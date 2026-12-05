@@ -40,12 +40,10 @@ const resources = {
       skills: {
         title: "Stack técnico",
         categories: {
-          backend: "Backend",
-          data: "Datos",
-          devops: "Infraestructura y DevOps",
+          backend_data: "Backend y Datos",
           security: "Seguridad",
-          testing: "Testing",
           frontend: "Frontend",
+          devops_testing: "DevOps y Testing",
         },
         items: {
           least_privilege: "Mínimo privilegio",
@@ -385,14 +383,14 @@ const resources = {
         },
         descriptions: {
           rackmark:
-            "PWA offline-first de entrenamiento de fuerza en TypeScript y Preact (Vite): registro en vivo para gimnasio, analítica de progresión (e1RM), volumen muscular, composición corporal y adherencia. Importa exportaciones ZIP/CSV de Samsung Health mediante un Web Worker dedicado, persiste en IndexedDB y sincroniza por bloques mensuales con Cloud Firestore bajo reglas por UID. Incluye Coach IA contextualizado por fases, modo demo sin registro y 123 tests en Vitest con Biome en GitHub Actions CI.",
-          tfg: "Plataforma BI diseñada y desplegada end-to-end (en coordinación con el equipo de IT) que cruza telemetría de 3 herramientas corporativas (Cortex XDR, Proofpoint y Endpoint Central) para detectar activos no inventariados (Shadow IT), calcular riesgo por equipo (BitLocker, administradores locales) y analizar amenazas de correo. Pipeline ETL en Python optimizado paralelizando ingestas independientes con Celery y Redis sin bloqueo web, reduciendo el tiempo de ejecución de ~1 min a ~25 s (~58%), con validación por contratos y auditoría histórica en PostgreSQL. Desplegada en producción con Docker Compose (Nginx, Gunicorn, PostgreSQL, Redis y Celery) y CI en GitHub Actions (pytest).",
+            "App de entrenamiento de fuerza pensada para apuntar series en el gimnasio sin depender de cobertura y comprobar si hay progresión real. Funciona sin conexión, importa exportaciones de Samsung Health e incluye análisis por fases con IA y una demo abierta sin registro.",
+          tfg: "El equipo de IT consultaba tres herramientas de seguridad por separado y no tenía forma automática de detectar equipos fuera del inventario (Shadow IT). Construí de principio a fin un cuadro de mando único en producción que cruza esas fuentes, estima el riesgo por equipo y redujo la carga de datos de ~1 min a ~25 s (~58%).",
           gustome:
-            "Plataforma SaaS de cartas digitales con planes por suscripción (Free, Basic y Pro) y pasarela de pagos con Stripe: filtros por alérgenos y dieta para el comensal, pedidos sincronizados en tiempo real entre mesa y cocina (Firestore onSnapshot) y digitalización de cartas en papel mediante OCR con OpenAI normalizado contra un catálogo maestro de ingredientes. Autorización por rol con Firestore Security Rules y CI/CD con GitHub Actions.",
+            "Plataforma para que restaurantes digitalicen su carta en papel a partir de una foto y reciban pedidos en tiempo real desde la mesa, con filtros por alérgenos para el comensal y planes de suscripción integrados.",
           mormas:
-            "Aplicación web en Java/Spring Boot para gestionar carreras de montaña sobre un modelo relacional de 14 tablas en PostgreSQL: inscripciones, control de acceso para 3 roles (promotor, atleta y voluntario), borrado lógico (soft delete) para preservar el histórico de competiciones, confirmaciones por email y justificantes PDF. Validada mediante pruebas de usabilidad obteniendo un 87,5/100 en la escala SUS.",
+            "Aplicación web para gestionar carreras de montaña de punta a punta: inscripciones, control de acceso diferenciado para promotor, atleta y voluntario, confirmaciones por email y justificantes PDF. Validada con usuarios obteniendo un 87,5/100 en usabilidad (SUS).",
           marketpulse:
-            "Paquete Python de análisis financiero que descarga históricos de Yahoo Finance en una única llamada por lote y calcula rentabilidades diarias, volatilidad y matrices de correlación entre sectores. La lógica está separada de la presentación (Streamlit y Jupyter) y cubierta con tests unitarios y de integración en pytest.",
+            "Paquete en Python para descargar históricos bursátiles en lote y calcular rentabilidades, volatilidad y matrices de correlación entre sectores, con panel interactivo en Streamlit y batería de tests.",
         },
         captions: {
           rackmark: {
@@ -515,12 +513,10 @@ const resources = {
       skills: {
         title: "Tech stack",
         categories: {
-          backend: "Backend",
-          data: "Data",
-          devops: "Infrastructure & DevOps",
+          backend_data: "Backend & Data",
           security: "Security",
-          testing: "Testing",
           frontend: "Frontend",
+          devops_testing: "DevOps & Testing",
         },
         items: {
           least_privilege: "Least privilege",
@@ -860,14 +856,14 @@ const resources = {
         },
         descriptions: {
           rackmark:
-            "Offline-first strength training PWA built with TypeScript and Preact (Vite): live gym workout logging, progression analytics (e1RM), muscle volume, body composition, and adherence. Imports Samsung Health ZIP/CSV exports in a dedicated Web Worker, persists locally in IndexedDB, and syncs in monthly buckets with Cloud Firestore under UID security rules. Includes a phase-aware AI Coach, no-signup interactive demo mode, and 123 Vitest tests with Biome in GitHub Actions CI.",
-          tfg: "BI platform designed and deployed end-to-end (in coordination with the IT team) cross-referencing telemetry from 3 corporate security tools (Cortex XDR, Proofpoint, and Endpoint Central) to detect unmanaged assets (Shadow IT), compute endpoint risk scores (BitLocker, local admins), and analyze email threats. Optimized Python ETL pipeline parallelizing independent data ingestions via Celery and Redis without blocking web threads, cutting execution time from ~1 min to ~25 s (~58%), with validation contracts and historical auditing in PostgreSQL. Deployed to production with Docker Compose (Nginx, Gunicorn, PostgreSQL, Redis, and Celery) and GitHub Actions CI (pytest).",
+            "Strength training app built to log gym sets without relying on mobile signal and track real progression. Works offline, imports Samsung Health exports, and includes phase-aware AI analysis plus an open no-signup demo.",
+          tfg: "IT teams were checking three separate security tools with no automated way to spot unmanaged devices (Shadow IT). I built and deployed an end-to-end dashboard in production that cross-references those sources, scores endpoint risk, and cut data ingestion time from ~1 min to ~25 s (~58%).",
           gustome:
-            "Multi-tenant SaaS digital menu platform with subscription tiers (Free, Basic, and Pro) and Stripe payment integration: allergen and dietary filters for diners, real-time order synchronization between table and kitchen (Firestore onSnapshot), and paper menu digitalization via OpenAI OCR normalized against a master ingredient catalog. Role-based Firestore Security Rules and GitHub Actions CI/CD.",
+            "Platform for restaurants to digitize paper menus from a photo and receive real-time table orders, featuring allergen filters for diners and integrated subscription tiers.",
           mormas:
-            "Java/Spring Boot web application for mountain race management built on a 14-table PostgreSQL relational schema: registrations, role-based access control across 3 roles (promoter, athlete, and volunteer), logical soft delete to preserve competition history, email confirmations, and PDF receipts. Validated through user testing with an 87.5/100 SUS usability score.",
+            "Web application to manage mountain races end-to-end: registrations, role-based access for promoters, athletes, and volunteers, email confirmations, and PDF receipts. Validated with users at 87.5/100 on the SUS usability scale.",
           marketpulse:
-            "Python financial analysis package that batch-downloads historical series from Yahoo Finance in a single call and computes daily returns, volatility, and cross-sector correlation matrices. Core logic is decoupled from presentation (Streamlit and Jupyter) and covered with unit and integration tests in pytest.",
+            "Python package to batch-download historical market series and compute daily returns, volatility, and cross-sector correlation matrices, paired with a Streamlit dashboard and automated tests.",
         },
         captions: {
           rackmark: {

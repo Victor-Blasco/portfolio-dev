@@ -84,8 +84,11 @@ function SkillsGrid() {
             </header>
             <ul className="skill-chips-list">
               {category.items.map((item) => (
-                <li key={item} className="skill-chip">
-                  {item}
+                <li
+                  key={item.name}
+                  className={`skill-chip ${item.core ? "core" : ""}`}
+                >
+                  {item.name}
                 </li>
               ))}
             </ul>
