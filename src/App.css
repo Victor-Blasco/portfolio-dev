@@ -119,6 +119,7 @@ h2::after {
   --text-color: #0f172a;
   --text-secondary: #475569;
   --section-bg: rgba(248, 250, 252, 0.78);
+  --nav-bg: rgba(248, 250, 252, 0.94);
   --card-bg: rgba(255, 255, 255, 0.85);
   --surface-tinted: rgba(15, 23, 42, 0.035);
   --modal-bg: #ffffff;
@@ -160,6 +161,7 @@ h2::after {
   --text-color: #f1f5f9;
   --text-secondary: #94a3b8;
   --section-bg: rgba(15, 23, 42, 0.72);
+  --nav-bg: rgba(11, 17, 32, 0.94);
   --card-bg: rgba(19, 28, 49, 0.82);
   --surface-tinted: rgba(255, 255, 255, 0.045);
   --modal-bg: #131c31;

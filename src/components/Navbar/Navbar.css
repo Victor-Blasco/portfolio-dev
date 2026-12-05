@@ -2,22 +2,19 @@
 
 nav {
   position: fixed;
-  top: 1.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  width: calc(100% - 3rem);
-  max-width: 1000px;
+  top: 0;
+  left: 0;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.6rem 2rem;
-  background: var(--section-bg);
+  /* Alinea logo y acciones con la columna de 1200 px (con 2rem de margen mínimo) */
+  padding: 0.6rem max(2rem, calc((100% - 1200px) / 2 + 2rem));
+  background: var(--nav-bg);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   z-index: 1000;
-  border-radius: 50px;
-  border: 1px solid var(--card-border);
-  box-shadow: var(--glass-shadow);
+  border-bottom: 1px solid var(--card-border);
   transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
   box-sizing: border-box;
 }
@@ -205,9 +202,9 @@ nav {
 
 @media (max-width: 768px) {
   nav {
-    top: 1rem;
+    top: 0;
     padding: 0.5rem 1.25rem;
-    width: calc(100% - 2.5rem);
+    width: 100%;
   }
 
   .mode-toggle {
@@ -239,17 +236,17 @@ nav {
 
   .nav-links {
     position: absolute;
-    top: calc(100% + 0.5rem);
+    top: 100%;
     left: 0;
     width: 100%;
     flex-direction: column;
-    background-color: var(--card-bg);
-    border: 1px solid var(--card-border);
+    background-color: var(--modal-bg);
+    border-bottom: 1px solid var(--card-border);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    border-radius: 20px;
+    border-radius: 0;
     opacity: 0;
-    transform: translateY(-8px) scale(0.98);
+    transform: translateY(-8px);
     transform-origin: top center;
     visibility: hidden;
     pointer-events: none;
@@ -262,7 +259,7 @@ nav {
 
   .nav-links.active {
     opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: translateY(0);
     visibility: visible;
     pointer-events: auto;
   }
