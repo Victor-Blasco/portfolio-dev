@@ -1,29 +1,23 @@
 import { useEffect, useRef } from "react";
-import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import "./ArchitectureModal.css";
-
-const FOCUSABLE_SELECTOR =
-  'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
 /**
  * Modal interactivo que presenta el Caso de Estudio y Diagrama de Arquitectura
  * para los proyectos del portfolio (RackMark, TFG, Gustomé, MoRMaS).
- * Se renderiza mediante un Portal de React, gestiona Focus Trap y restauración de foco.
+ * Usa el elemento nativo <dialog> (top layer, foco, Esc y retorno de foco automáticos).
  *
  * @param {Object} props - Propiedades del componente.
  * @param {boolean} props.isOpen - Indica si el modal está abierto.
- * @param {boolean} [props.isLightboxOpen=false] - Indica si el visor de imágenes a pantalla completa está abierto.
  * @param {Function} props.onClose - Función para cerrar el modal.
  * @param {string} [props.projectKey='tfg'] - Clave del proyecto ('rackmark', 'tfg', 'gustome', 'mormas').
  * @param {string} [props.fallbackTitle=''] - Título de respaldo si no se encuentra en i18n.
  * @param {Array<{src: string, caption: string, originalIndex: number}>} [props.previewImages=[]] - Capturas destacadas para mostrar en el modal.
  * @param {Function} [props.onPreviewClick] - Callback invocado al hacer clic en una captura destacada.
- * @returns {React.ReactPortal|null} El modal renderizado o null si está cerrado.
+ * @returns {JSX.Element|null} El modal nativo o null si no está abierto.
  */
 function ArchitectureModal({
   isOpen,
-  isLightboxOpen = false,
   onClose,
   projectKey = "tfg",
   fallbackTitle = "",
@@ -31,65 +25,18 @@ function ArchitectureModal({
   onPreviewClick,
 }) {
   const { t } = useTranslation();
-  const modalRef = useRef(null);
-  const closeBtnRef = useRef(null);
+  const dialogRef = useRef(null);
 
-  // Bloqueo de scroll, foco inicial y restauración de foco al cerrar
   useEffect(() => {
-    if (!isOpen) return;
+    const dialog = dialogRef.current;
+    if (!dialog) return;
 
-    const previousFocus = document.activeElement;
-    document.body.style.overflow = "hidden";
-    closeBtnRef.current?.focus();
-
-    return () => {
-      document.body.style.overflow = "";
-      if (previousFocus && typeof previousFocus.focus === "function") {
-        previousFocus.focus();
-      }
-    };
+    if (isOpen && !dialog.open) {
+      dialog.showModal();
+    } else if (!isOpen && dialog.open) {
+      dialog.close();
+    }
   }, [isOpen]);
-
-  // Teclado: Escape y Focus Trap cuando el Lightbox no está superpuesto
-  useEffect(() => {
-    if (!isOpen) return;
-
-    const handleKeyDown = (e) => {
-      if (isLightboxOpen) return;
-
-      if (e.key === "Escape") {
-        onClose();
-        return;
-      }
-
-      if (e.key === "Tab" && modalRef.current) {
-        const focusable = Array.from(
-          modalRef.current.querySelectorAll(FOCUSABLE_SELECTOR)
-        ).filter((el) => el.getClientRects().length > 0);
-
-        if (focusable.length === 0) {
-          e.preventDefault();
-          return;
-        }
-
-        const first = focusable[0];
-        const last = focusable[focusable.length - 1];
-
-        if (e.shiftKey) {
-          if (document.activeElement === first || !modalRef.current.contains(document.activeElement)) {
-            e.preventDefault();
-            last.focus();
-          }
-        } else if (document.activeElement === last || !modalRef.current.contains(document.activeElement)) {
-          e.preventDefault();
-          first.focus();
-        }
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isOpen, isLightboxOpen, onClose]);
 
   if (!isOpen || !projectKey) {
     return null;
@@ -101,15 +48,32 @@ function ArchitectureModal({
   const contributions = Array.isArray(archData.contributions) ? archData.contributions : [];
   const title = archData.title || fallbackTitle;
 
-  return createPortal(
-    <div className="arch-modal-overlay" onClick={onClose} role="dialog" aria-modal="true" aria-labelledby="arch-modal-title">
-      <div ref={modalRef} className="arch-modal-card glass-panel" onClick={(e) => e.stopPropagation()}>
+  const handleBackdropClick = (e) => {
+    if (e.target === dialogRef.current) {
+      onClose();
+    }
+  };
+
+  const handleCancel = (e) => {
+    e.preventDefault();
+    onClose();
+  };
+
+  return (
+    <dialog
+      ref={dialogRef}
+      className="arch-modal-dialog"
+      aria-labelledby="arch-modal-title"
+      onCancel={handleCancel}
+      onClick={handleBackdropClick}
+    >
+      <div className="arch-modal-card glass-panel">
         <button
-          ref={closeBtnRef}
           type="button"
           className="arch-modal-close"
           onClick={onClose}
           aria-label={t("projects.close_architecture")}
+          autoFocus
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <line x1="18" y1="6" x2="6" y2="18"></line>
@@ -198,7 +162,6 @@ function ArchitectureModal({
             <ul className="arch-contributions-list">
               {contributions.map((point, idx) => (
                 <li key={idx} className="arch-contribution-item">
-                  <span className="arch-contribution-bullet" aria-hidden="true">✦</span>
                   <span>{point}</span>
                 </li>
               ))}
@@ -242,8 +205,7 @@ function ArchitectureModal({
           </div>
         )}
       </div>
-    </div>,
-    document.body
+    </dialog>
   );
 }
 

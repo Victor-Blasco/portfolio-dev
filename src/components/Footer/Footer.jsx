@@ -19,14 +19,15 @@ function Footer() {
           <h3>Víctor Blasco</h3>
           <p>{t("footer.role")}</p>
           <div className="footer-socials">
-            <a href="https://github.com/Victor-Blasco" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <a href="https://github.com/Victor-Blasco" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="footer-icon-link">
               <Icon name="github" />
             </a>
-            <a href="https://linkedin.com/in/victor-blasco-garcia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a href="https://linkedin.com/in/victor-blasco-garcia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="footer-icon-link">
               <Icon name="linkedin" />
             </a>
-            <a href="mailto:victorblascogar@gmail.com" aria-label="Email">
+            <a href="mailto:victorblascogar@gmail.com" className="footer-email-link">
               <Icon name="email" />
+              <span>victorblascogar@gmail.com</span>
             </a>
           </div>
         </div>
@@ -36,7 +37,6 @@ function Footer() {
           <a href="#about">{t("navbar.about")}</a>
           <a href="#projects">{t("navbar.projects")}</a>
           <a href="#experience">{t("navbar.experience")}</a>
-          <a href="#contact">{t("navbar.contact")}</a>
         </div>
       </div>
       

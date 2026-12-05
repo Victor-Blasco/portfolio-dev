@@ -62,7 +62,7 @@ function Navbar({ darkMode, onToggleTheme }) {
 
   // ScrollSpy: Detectar qué sección está activa según la posición del scroll
   useEffect(() => {
-    const sections = ["about", "projects", "experience", "contact"];
+    const sections = ["about", "projects", "experience"];
 
     const handleScroll = () => {
       const scrollPosition = window.scrollY + 180; // Offset para la barra fija
@@ -79,10 +79,8 @@ function Navbar({ darkMode, onToggleTheme }) {
         }
       }
 
-      // Si está en el tope de la página
-      if (window.scrollY < 250) {
-        setActiveSection("");
-      }
+      // Si el scroll está por encima de la primera sección, limpiar indicador activo
+      setActiveSection("");
     };
 
     window.addEventListener("scroll", handleScroll, { passive: true });
@@ -95,10 +93,6 @@ function Navbar({ darkMode, onToggleTheme }) {
 
   return (
     <nav ref={navRef} className="glass-panel">
-      <div className="nav-logo">
-        <a href="#root" onClick={() => setIsMenuOpen(false)}>VB</a>
-      </div>
-
       <div id="primary-navigation" className={`nav-links ${isMenuOpen ? "active" : ""}`}>
         <a
           href="#about"
@@ -123,14 +117,6 @@ function Navbar({ darkMode, onToggleTheme }) {
           onClick={() => setIsMenuOpen(false)}
         >
           {t("navbar.experience")}
-        </a>
-        <a
-          href="#contact"
-          className={activeSection === "contact" ? "active" : ""}
-          aria-current={activeSection === "contact" ? "location" : undefined}
-          onClick={() => setIsMenuOpen(false)}
-        >
-          {t("navbar.contact")}
         </a>
       </div>
 

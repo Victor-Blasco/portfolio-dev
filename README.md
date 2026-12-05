@@ -1,6 +1,6 @@
 # Portfolio Web · Víctor Blasco
 
-Portfolio profesional de **Víctor Blasco**, Backend Software Engineer orientado a **Java/Spring Boot**, **Python/Django**, **PostgreSQL**, **Docker** y seguridad (**CyberArk PAM**).
+Portfolio profesional de **Víctor Blasco**, Software Engineer orientado a **Java/Spring Boot**, **Python/Django**, **React/TypeScript**, **PostgreSQL**, **Docker** y seguridad (**CyberArk PAM**).
 
 🌐 **Producción:** [https://victorblasco.vercel.app](https://victorblasco.vercel.app)
 

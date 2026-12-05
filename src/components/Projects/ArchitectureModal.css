@@ -1,26 +1,52 @@
 /* ArchitectureModal.css */
 
-.arch-modal-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(9, 9, 11, 0.8);
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+dialog.arch-modal-dialog {
+  border: none;
+  padding: 0;
+  background: transparent;
+  width: min(94vw, 1160px);
+  max-width: 1160px;
+  max-height: 90vh;
+  max-height: 90dvh;
+  margin: auto;
+  overflow: visible;
+  color: inherit;
+}
+
+dialog.arch-modal-dialog[open] {
+  animation: modalFadeIn 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+dialog.arch-modal-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.arch-modal-dialog::backdrop {
+  background: var(--modal-backdrop);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem 1.5rem max(1.5rem, env(safe-area-inset-bottom));
-  box-sizing: border-box;
-  animation: fadeIn 0.25s ease;
+  overflow: hidden;
+  overscroll-behavior: contain;
 }
 
 .arch-modal-card {
   position: relative;
   width: 100%;
-  max-width: 1160px;
   max-height: 90vh;
+  max-height: 90dvh;
   overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--modal-bg);
   border: 1px solid var(--card-border);
   border-radius: 20px;
@@ -137,8 +163,8 @@
 }
 
 .arch-docker-boundary {
-  border: 1px solid var(--card-border);
-  background: var(--section-bg);
+  border: none;
+  background: var(--surface-tinted);
   border-radius: 16px;
   padding: 1.25rem;
 }
@@ -185,24 +211,10 @@
   box-sizing: border-box;
 }
 
+.arch-node.node-type-web,
 .arch-node.node-type-broker {
-  border-color: var(--accent-secondary);
-  background: var(--glow-violet);
-}
-
-.arch-node.node-type-web {
-  border-color: var(--accent);
+  border-color: var(--accent-border);
   background: var(--glow-blue);
-}
-
-.arch-node.node-type-db {
-  border-color: rgba(16, 185, 129, 0.4);
-  background: rgba(16, 185, 129, 0.08);
-}
-
-.arch-node.node-type-etl {
-  border-color: rgba(245, 158, 11, 0.4);
-  background: rgba(245, 158, 11, 0.08);
 }
 
 .arch-node-step {
@@ -280,19 +292,11 @@
 }
 
 .arch-contribution-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.55rem;
+  border-left: 2px solid var(--accent-secondary);
+  padding: 0.1rem 0 0.1rem 0.85rem;
   font-size: 0.86rem;
   color: var(--text-secondary);
   line-height: 1.5;
-}
-
-.arch-contribution-bullet {
-  color: var(--accent-secondary);
-  font-size: 0.85rem;
-  line-height: 1.4;
-  flex-shrink: 0;
 }
 
 .arch-previews-grid {
@@ -329,7 +333,7 @@
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid var(--card-border);
-  background: #18181b;
+  background: var(--preview-frame-bg);
 }
 
 .arch-preview-img {
@@ -346,28 +350,35 @@
 
 .arch-preview-zoom-hint {
   position: absolute;
-  bottom: 0.5rem;
+  top: 0.5rem;
   right: 0.5rem;
   width: 30px;
   height: 30px;
   border-radius: 8px;
-  background: rgba(9, 9, 11, 0.75);
+  background: var(--zoom-hint-bg);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.18);
-  color: #ffffff;
+  color: var(--zoom-hint-text);
   display: flex;
   align-items: center;
   justify-content: center;
-  opacity: 0.85;
-  transition: background-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease;
+  opacity: 0;
+  transition: background-color 0.25s ease, transform 0.25s ease, opacity 0.2s ease;
 }
 
-.arch-preview-card:hover .arch-preview-zoom-hint {
+.arch-preview-card:hover .arch-preview-zoom-hint,
+.arch-preview-card:focus-visible .arch-preview-zoom-hint {
   background: var(--accent);
   border-color: var(--accent);
   opacity: 1;
-  transform: scale(1.08);
+  transform: scale(1.06);
+}
+
+@media (hover: none) {
+  .arch-preview-zoom-hint {
+    opacity: 0.85;
+  }
 }
 
 .arch-preview-caption {
@@ -456,6 +467,5 @@
 
   .arch-modal-card {
     padding: 1.25rem 0.9rem;
-    width: min(94vw, 880px);
   }
 }

@@ -9,7 +9,6 @@ const resources = {
         about: "Sobre mí",
         projects: "Proyectos",
         experience: "Trayectoria",
-        contact: "Contacto",
         toggle_theme: "Cambiar modo claro/oscuro",
         toggle_menu: "Abrir o cerrar menú de navegación",
         lang_es: "Cambiar idioma a español",
@@ -17,9 +16,9 @@ const resources = {
       },
       header: {
         greeting: "Disponible para nuevas oportunidades",
-        role: "Backend Software Engineer",
+        role: "Software Engineer",
         subheadline:
-          "Java/Spring Boot · Python/Django · PostgreSQL — con foco en seguridad (CyberArk PAM)",
+          "Java/Spring Boot · Python/Django · React/TypeScript · PostgreSQL — con foco en seguridad (CyberArk PAM)",
         location:
           "Castellón, España · Remoto / Híbrido / Abierto a reubicación",
         download_cv: "Descargar CV",
@@ -28,7 +27,7 @@ const resources = {
       },
       about: {
         title: "Sobre mí",
-        text: "Ingeniero Informático por la Universitat Jaume I y estudiante del Máster Universitario en Sistemas Inteligentes, orientado a backend. Desarrollo con Java/Spring Boot y Python/Django sobre PostgreSQL, construyo pipelines ETL con procesamiento asíncrono (Celery/Redis) y despliego con Docker y Nginx. En mis prácticas en Pamesa diseñé y desplegué end-to-end (junto al equipo de IT) una plataforma de KPIs de ciberseguridad que integra Cortex XDR, Proofpoint y Endpoint Central, y he completado el bootcamp de CyberArk PAM de NTT DATA. Busco un rol de backend donde la seguridad forme parte del diseño, no sea un añadido.",
+        text: "Ingeniero Informático por la Universitat Jaume I y estudiante del Máster Universitario en Sistemas Inteligentes. Desarrollo con Java/Spring Boot, Python/Django y React/TypeScript sobre PostgreSQL, construyo pipelines ETL con procesamiento asíncrono (Celery/Redis) y despliego con Docker y Nginx. En mis prácticas en Pamesa diseñé y desplegué end-to-end (junto al equipo de IT) una plataforma de KPIs de ciberseguridad que integra Cortex XDR, Proofpoint y Endpoint Central, y he completado el bootcamp de CyberArk PAM de NTT DATA. Busco un puesto de software engineer donde la seguridad forme parte del diseño, no sea un añadido.",
         languages_title: "Idiomas",
         lang_spanish: "Castellano",
         lang_valencian: "Valenciano",
@@ -37,29 +36,14 @@ const resources = {
         level_native: "Nativo",
         level_advanced_c1: "Avanzado (C1)",
         level_intermediate_b1: "Intermedio (B1)",
-        soft_skills_title: "Cómo trabajo",
-        skill_teamwork_title: "Código mantenible y colaborativo",
-        skill_teamwork_desc:
-          "Diseño de APIs limpias, documentación clara y uso de flujos de control de versiones pensados para que otros desarrolladores puedan escalar el proyecto sin fricción.",
-        skill_proactivity_title: "Visión de producto (End-to-End)",
-        skill_proactivity_desc:
-          "Capacidad para transformar un requisito de negocio desde el diseño del esquema en base de datos y pipelines asíncronos hasta una interfaz rápida e intuitiva.",
-        skill_problem_solving_title: "Pragmatismo y arquitectura sólida",
-        skill_problem_solving_desc:
-          "Elección de herramientas justificadas por el caso de uso (colas asíncronas con Celery/Redis, modelos relacionales o NoSQL) priorizando la estabilidad y el rendimiento.",
-        skill_adaptation_title: "Autonomía en entornos internacionales",
-        skill_adaptation_desc:
-          "Erasmus+ en Milán cursando asignaturas de máster en inglés, y proyectos en tres stacks distintos (Java, Python, React) en equipos de distinta composición.",
       },
       skills: {
         title: "Stack técnico",
         categories: {
-          backend: "Backend",
-          data: "Datos",
-          devops: "Infraestructura y DevOps",
+          backend_data: "Backend y Datos",
           security: "Seguridad",
-          testing: "Testing",
           frontend: "Frontend",
+          devops_testing: "DevOps y Testing",
         },
         items: {
           least_privilege: "Mínimo privilegio",
@@ -70,9 +54,9 @@ const resources = {
         title: "Proyectos",
         private_repo: "Código privado (NDA)",
         view_on_github: "Ver en GitHub",
-        view_demo: "Probar Demo",
-        view_architecture: "Ver Arquitectura",
-        previews_title: "Vista Previa de la Interfaz",
+        view_demo: "Probar demo",
+        view_architecture: "Ver arquitectura",
+        previews_title: "Vista previa de la interfaz",
         zoom_preview: "Ampliar captura",
         prev_image: "Imagen anterior",
         next_image: "Siguiente imagen",
@@ -157,13 +141,6 @@ const resources = {
                 title: "Code-Splitting, 123 Tests (Vitest) y CI con Biome",
                 desc: "Carga diferida de vistas pesadas y librerías de gráficas con preact/compat, respaldada por 9 suites (123 tests de dominio, sincronización, seguridad y accesibilidad) y validación continua con tsc, Vitest y Biome."
               }
-            ],
-            contributions_title: "Alcance Técnico Clave",
-            contributions: [
-              "Registro en vivo pensado para móvil: precarga de última sesión, temporizador de descanso persistente en navegación y soporte de carga con peso corporal (+BW).",
-              "Analítica de fuerza y composición corporal: cálculo de e1RM, tendencia de peso con media móvil de 7 días, matriz semanal de volumen muscular y calendario de adherencia.",
-              "Coach IA contextualizado: informes técnicos o sencillos adaptados a la fase nutricional y de entrenamiento activa (definición, volumen, mantenimiento).",
-              "Calidad y portabilidad: 123 tests automatizados en Vitest (incluyendo security.test.ts y ui-a11y.test.ts), exportación/restauración completa y despliegue continuo en Firebase Hosting."
             ]
           },
           tfg: {
@@ -229,13 +206,6 @@ const resources = {
                 title: "Despliegue con Docker Compose y CI en GitHub Actions",
                 desc: "Orquestación aislada con Docker Compose (Nginx, Gunicorn, PostgreSQL, Redis y worker Celery) gobernada por healthchecks, respaldada por integración continua en GitHub Actions que ejecuta pytest y la suite de Django en cada entrega."
               }
-            ],
-            contributions_title: "Alcance Técnico e Impacto (End-to-End)",
-            contributions: [
-              "Correlación Multi-Fuente (Shadow IT): Identificación de alertas generadas por equipos fuera del inventario corporativo y análisis de amenazas de correo en Proofpoint con enriquecimiento geográfico por IP.",
-              "Ingesta Asíncrona y Optimización (~1 min a ~25 s, ~58%): Paralelización de ingestas independientes en segundo plano con Celery y Redis sin bloquear el servidor web, reduciendo el tiempo de ejecución de ~1 min a ~25 s (~58%) con auditoría completa de cada ciclo.",
-              "Calidad de Software y ADRs: Batería de tests unitarios y de integración (pytest + Django tests) para el pipeline ETL y el control de acceso (RBAC), manteniendo registro documental en ADRs.",
-              "Puesta en Producción y Seguridad: Configuración de cabeceras de seguridad en Nginx, aislamiento de secretos por entorno y automatización de copias de seguridad."
             ]
           },
           gustome: {
@@ -399,14 +369,14 @@ const resources = {
         },
         descriptions: {
           rackmark:
-            "PWA offline-first de entrenamiento de fuerza en TypeScript y Preact (Vite): registro en vivo para gimnasio, analítica de progresión (e1RM), volumen muscular, composición corporal y adherencia. Importa exportaciones ZIP/CSV de Samsung Health mediante un Web Worker dedicado, persiste en IndexedDB y sincroniza por bloques mensuales con Cloud Firestore bajo reglas por UID. Incluye Coach IA contextualizado por fases, modo demo sin registro y 123 tests en Vitest con Biome en GitHub Actions CI.",
-          tfg: "Plataforma BI diseñada y desplegada end-to-end (en coordinación con el equipo de IT) que cruza telemetría de 3 herramientas corporativas (Cortex XDR, Proofpoint y Endpoint Central) para detectar activos no inventariados (Shadow IT), calcular riesgo por equipo (BitLocker, administradores locales) y analizar amenazas de correo. Pipeline ETL en Python optimizado paralelizando ingestas independientes con Celery y Redis sin bloqueo web, reduciendo el tiempo de ejecución de ~1 min a ~25 s (~58%), con validación por contratos y auditoría histórica en PostgreSQL. Desplegada en producción con Docker Compose (Nginx, Gunicorn, PostgreSQL, Redis y Celery) y CI en GitHub Actions (pytest).",
+            "App de entrenamiento de fuerza pensada para apuntar series en el gimnasio sin depender de cobertura y comprobar si hay progresión real. Funciona sin conexión, importa exportaciones de Samsung Health e incluye análisis por fases con IA y una demo abierta sin registro.",
+          tfg: "El equipo de IT consultaba tres herramientas de seguridad por separado y no tenía forma automática de detectar equipos fuera del inventario (Shadow IT). Construí de principio a fin un cuadro de mando único en producción que cruza esas fuentes, estima el riesgo por equipo y redujo la carga de datos de ~1 min a ~25 s (~58%).",
           gustome:
-            "Plataforma SaaS de cartas digitales con planes por suscripción (Free, Basic y Pro) y pasarela de pagos con Stripe: filtros por alérgenos y dieta para el comensal, pedidos sincronizados en tiempo real entre mesa y cocina (Firestore onSnapshot) y digitalización de cartas en papel mediante OCR con OpenAI normalizado contra un catálogo maestro de ingredientes. Autorización por rol con Firestore Security Rules y CI/CD con GitHub Actions.",
+            "Plataforma para que restaurantes digitalicen su carta en papel a partir de una foto y reciban pedidos en tiempo real desde la mesa, con filtros por alérgenos para el comensal y planes de suscripción integrados.",
           mormas:
-            "Aplicación web en Java/Spring Boot para gestionar carreras de montaña sobre un modelo relacional de 14 tablas en PostgreSQL: inscripciones, control de acceso para 3 roles (promotor, atleta y voluntario), borrado lógico (soft delete) para preservar el histórico de competiciones, confirmaciones por email y justificantes PDF. Validada mediante pruebas de usabilidad obteniendo un 87,5/100 en la escala SUS.",
+            "Aplicación web para gestionar carreras de montaña de punta a punta: inscripciones, control de acceso diferenciado para promotor, atleta y voluntario, confirmaciones por email y justificantes PDF. Validada con usuarios obteniendo un 87,5/100 en usabilidad (SUS).",
           marketpulse:
-            "Paquete Python de análisis financiero que descarga históricos de Yahoo Finance en una única llamada por lote y calcula rentabilidades diarias, volatilidad y matrices de correlación entre sectores. La lógica está separada de la presentación (Streamlit y Jupyter) y cubierta con tests unitarios y de integración en pytest.",
+            "Paquete en Python para descargar históricos bursátiles en lote y calcular rentabilidades, volatilidad y matrices de correlación entre sectores, con panel interactivo en Streamlit y batería de tests.",
         },
         captions: {
           rackmark: {
@@ -441,7 +411,7 @@ const resources = {
         title: "Trayectoria",
         subtitle:
           "Una mirada cronológica a mi formación académica y mi trayectoria profesional.",
-        filter_all: "Ver Todo",
+        filter_all: "Ver todo",
         filter_work: "Experiencia",
         filter_education: "Educación",
         titles: {
@@ -482,31 +452,11 @@ const resources = {
           uji: "Programación, estructuras de datos y algoritmos, bases de datos, redes y desarrollo web. TFG: plataforma BI de ciberseguridad desarrollada durante las prácticas en Pamesa.",
         },
       },
-      contact: {
-        title: "Contacto",
-        headline: "¡Trabajemos juntos!",
-        text: "Actualmente estoy buscando nuevas oportunidades profesionales. Si tienes alguna pregunta o simplemente quieres saludar, ¡no dudes en escribirme!",
-        form_name: "Nombre",
-        form_name_placeholder: "Tu nombre",
-        form_email: "Email",
-        form_email_placeholder: "Tu email",
-        form_message: "Mensaje",
-        form_message_placeholder: "Tu mensaje",
-        form_submit: "Enviar Mensaje",
-        form_sending: "Enviando...",
-        form_success_title: "¡Mensaje enviado con éxito!",
-        form_success_desc: "Gracias por contactar. He recibido tu mensaje y te responderé lo antes posible.",
-        form_send_another: "Enviar otro mensaje",
-        form_error: "Hubo un error al enviar el mensaje. Por favor, inténtalo de nuevo o escríbeme directamente por email.",
-        form_aria_label: "Formulario de contacto",
-        copy_email: "Copiar",
-        email_copied: "¡Copiado!",
-      },
       footer: {
         copyright:
           "© {{year}} Víctor Blasco García. Todos los derechos reservados.",
         design_by: "Diseñado & Desarrollado por Víctor Blasco",
-        role: "Ingeniería Informática | Backend & Seguridad",
+        role: "Ingeniería Informática | Software & Seguridad",
         home: "Inicio",
         back_to_top: "Volver arriba",
       },
@@ -518,7 +468,6 @@ const resources = {
         about: "About me",
         projects: "Projects",
         experience: "Career",
-        contact: "Contact",
         toggle_theme: "Toggle light/dark mode",
         toggle_menu: "Toggle navigation menu",
         lang_es: "Switch language to Spanish",
@@ -526,9 +475,9 @@ const resources = {
       },
       header: {
         greeting: "Open to new opportunities",
-        role: "Backend Software Engineer",
+        role: "Software Engineer",
         subheadline:
-          "Java/Spring Boot · Python/Django · PostgreSQL — security-focused (CyberArk PAM)",
+          "Java/Spring Boot · Python/Django · React/TypeScript · PostgreSQL — security-focused (CyberArk PAM)",
         location:
           "Castellón, Spain · Remote / Hybrid / Open to relocation",
         download_cv: "Download CV",
@@ -537,7 +486,7 @@ const resources = {
       },
       about: {
         title: "About me",
-        text: "Computer Engineering graduate (Universitat Jaume I) currently pursuing an MSc in Intelligent Systems, focused on backend. I build with Java/Spring Boot and Python/Django on PostgreSQL, design ETL pipelines with asynchronous processing (Celery/Redis), and deploy with Docker and Nginx. During my internship at Pamesa I designed and deployed end-to-end (in coordination with the IT team) a cybersecurity KPI platform integrating Cortex XDR, Proofpoint, and Endpoint Central, and I've completed NTT DATA's CyberArk PAM bootcamp. I'm looking for a backend role where security is part of the design, not an afterthought.",
+        text: "Computer Engineering graduate (Universitat Jaume I) currently pursuing an MSc in Intelligent Systems. I build with Java/Spring Boot, Python/Django, and React/TypeScript on PostgreSQL, design ETL pipelines with asynchronous processing (Celery/Redis), and deploy with Docker and Nginx. During my internship at Pamesa I designed and deployed end-to-end (in coordination with the IT team) a cybersecurity KPI platform integrating Cortex XDR, Proofpoint, and Endpoint Central, and I've completed NTT DATA's CyberArk PAM bootcamp. I'm looking for a software engineering role where security is part of the design, not an afterthought.",
         languages_title: "Languages",
         lang_spanish: "Spanish",
         lang_valencian: "Valencian",
@@ -546,29 +495,14 @@ const resources = {
         level_native: "Native",
         level_advanced_c1: "Advanced (C1)",
         level_intermediate_b1: "Intermediate (B1)",
-        soft_skills_title: "How I Work",
-        skill_teamwork_title: "Maintainable & Collaborative Code",
-        skill_teamwork_desc:
-          "Designing clean APIs, clear documentation, and version control workflows structured so other developers can scale the project without friction.",
-        skill_proactivity_title: "Product Vision (End-to-End)",
-        skill_proactivity_desc:
-          "Ability to transform a business requirement from database schema design and asynchronous pipelines all the way to a fast, intuitive interface.",
-        skill_problem_solving_title: "Pragmatism & Solid Architecture",
-        skill_problem_solving_desc:
-          "Selecting tools justified by the use case (asynchronous queues with Celery/Redis, relational or NoSQL models) prioritizing stability and performance.",
-        skill_adaptation_title: "Autonomy in International Environments",
-        skill_adaptation_desc:
-          "Erasmus+ in Milan taking master's courses taught in English, and projects across three different stacks (Java, Python, React) in varying team setups.",
       },
       skills: {
         title: "Tech stack",
         categories: {
-          backend: "Backend",
-          data: "Data",
-          devops: "Infrastructure & DevOps",
+          backend_data: "Backend & Data",
           security: "Security",
-          testing: "Testing",
           frontend: "Frontend",
+          devops_testing: "DevOps & Testing",
         },
         items: {
           least_privilege: "Least privilege",
@@ -666,13 +600,6 @@ const resources = {
                 title: "Code-Splitting, 123 Tests (Vitest) & Biome CI",
                 desc: "Lazy-loaded heavy views and charting modules via preact/compat, backed by 9 test suites (123 tests covering domain logic, sync, security, and accessibility) plus tsc, Vitest, and Biome in CI."
               }
-            ],
-            contributions_title: "Key Technical Scope",
-            contributions: [
-              "Mobile-first live workout logging: preloads previous sets, persistent rest timer across tabs, and bodyweight (+BW) load support.",
-              "Strength & body composition analytics: e1RM progression tracking, 7-day moving average weight trend, weekly muscle volume matrix, and adherence calendar.",
-              "Phase-aware AI Coach: technical or plain-language reports tailored to the active training/nutrition phase (cutting, bulking, maintenance).",
-              "Quality & portability: 123 automated Vitest tests (including security.test.ts and ui-a11y.test.ts), full backup/restore, and continuous deployment on Firebase Hosting."
             ]
           },
           tfg: {
@@ -738,13 +665,6 @@ const resources = {
                 title: "Docker Compose Deployment & GitHub Actions CI",
                 desc: "Isolated orchestration with Docker Compose (Nginx, Gunicorn, PostgreSQL, Redis, and Celery worker) governed by healthchecks, backed by a GitHub Actions CI pipeline running pytest and Django test suites on every push."
               }
-            ],
-            contributions_title: "Technical Scope & Impact (End-to-End)",
-            contributions: [
-              "Multi-Source Correlation (Shadow IT): Automated identification of critical alerts triggered by uninventoried assets and Proofpoint email threat intelligence with IP geolocation enrichment.",
-              "Asynchronous Ingestion & Optimization (~1 min to ~25 s, ~58%): Parallelized independent data ingestions in the background via Celery and Redis without blocking web threads, cutting execution time from ~1 min to ~25 s (~58%) with full audit logging.",
-              "Software Quality & ADRs: Unit and integration test coverage (pytest + Django tests) across the ETL pipeline and role-based access control (RBAC), documented through formal ADRs.",
-              "Production Hardening: Security HTTP headers in Nginx, environment-isolated secrets management, and automated database backup scripts."
             ]
           },
           gustome: {
@@ -908,14 +828,14 @@ const resources = {
         },
         descriptions: {
           rackmark:
-            "Offline-first strength training PWA built with TypeScript and Preact (Vite): live gym workout logging, progression analytics (e1RM), muscle volume, body composition, and adherence. Imports Samsung Health ZIP/CSV exports in a dedicated Web Worker, persists locally in IndexedDB, and syncs in monthly buckets with Cloud Firestore under UID security rules. Includes a phase-aware AI Coach, no-signup interactive demo mode, and 123 Vitest tests with Biome in GitHub Actions CI.",
-          tfg: "BI platform designed and deployed end-to-end (in coordination with the IT team) cross-referencing telemetry from 3 corporate security tools (Cortex XDR, Proofpoint, and Endpoint Central) to detect unmanaged assets (Shadow IT), compute endpoint risk scores (BitLocker, local admins), and analyze email threats. Optimized Python ETL pipeline parallelizing independent data ingestions via Celery and Redis without blocking web threads, cutting execution time from ~1 min to ~25 s (~58%), with validation contracts and historical auditing in PostgreSQL. Deployed to production with Docker Compose (Nginx, Gunicorn, PostgreSQL, Redis, and Celery) and GitHub Actions CI (pytest).",
+            "Strength training app built to log gym sets without relying on mobile signal and track real progression. Works offline, imports Samsung Health exports, and includes phase-aware AI analysis plus an open no-signup demo.",
+          tfg: "IT teams were checking three separate security tools with no automated way to spot unmanaged devices (Shadow IT). I built and deployed an end-to-end dashboard in production that cross-references those sources, scores endpoint risk, and cut data ingestion time from ~1 min to ~25 s (~58%).",
           gustome:
-            "Multi-tenant SaaS digital menu platform with subscription tiers (Free, Basic, and Pro) and Stripe payment integration: allergen and dietary filters for diners, real-time order synchronization between table and kitchen (Firestore onSnapshot), and paper menu digitalization via OpenAI OCR normalized against a master ingredient catalog. Role-based Firestore Security Rules and GitHub Actions CI/CD.",
+            "Platform for restaurants to digitize paper menus from a photo and receive real-time table orders, featuring allergen filters for diners and integrated subscription tiers.",
           mormas:
-            "Java/Spring Boot web application for mountain race management built on a 14-table PostgreSQL relational schema: registrations, role-based access control across 3 roles (promoter, athlete, and volunteer), logical soft delete to preserve competition history, email confirmations, and PDF receipts. Validated through user testing with an 87.5/100 SUS usability score.",
+            "Web application to manage mountain races end-to-end: registrations, role-based access for promoters, athletes, and volunteers, email confirmations, and PDF receipts. Validated with users at 87.5/100 on the SUS usability scale.",
           marketpulse:
-            "Python financial analysis package that batch-downloads historical series from Yahoo Finance in a single call and computes daily returns, volatility, and cross-sector correlation matrices. Core logic is decoupled from presentation (Streamlit and Jupyter) and covered with unit and integration tests in pytest.",
+            "Python package to batch-download historical market series and compute daily returns, volatility, and cross-sector correlation matrices, paired with a Streamlit dashboard and automated tests.",
         },
         captions: {
           rackmark: {
@@ -991,30 +911,10 @@ const resources = {
           uji: "Programming, data structures and algorithms, databases, computer networks, and web development. BSc Thesis: cybersecurity BI platform built during my internship at Pamesa.",
         },
       },
-      contact: {
-        title: "Contact",
-        headline: "Let's work together!",
-        text: "I am currently looking for new professional opportunities. If you have any questions or just want to say hi, feel free to drop me a message!",
-        form_name: "Name",
-        form_name_placeholder: "Your name",
-        form_email: "Email",
-        form_email_placeholder: "Your email",
-        form_message: "Message",
-        form_message_placeholder: "Your message",
-        form_submit: "Send Message",
-        form_sending: "Sending...",
-        form_success_title: "Message sent successfully!",
-        form_success_desc: "Thanks for reaching out! I have received your message and will get back to you as soon as possible.",
-        form_send_another: "Send another message",
-        form_error: "There was an error sending your message. Please try again or write to me directly via email.",
-        form_aria_label: "Contact form",
-        copy_email: "Copy",
-        email_copied: "Copied!",
-      },
       footer: {
         copyright: "© {{year}} Víctor Blasco García. All rights reserved.",
         design_by: "Designed & Developed by Víctor Blasco",
-        role: "Computer Engineering | Backend & Security",
+        role: "Computer Engineering | Software & Security",
         home: "Home",
         back_to_top: "Back to top",
       },
