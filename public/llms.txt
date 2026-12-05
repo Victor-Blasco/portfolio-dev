@@ -1,6 +1,6 @@
-# Víctor Blasco - Backend Software Engineer
+# Víctor Blasco - Software Engineer
 
-> Portfolio profesional de Víctor Blasco, Backend Software Engineer especializado en Java/Spring Boot, Python/Django, PostgreSQL, Docker y seguridad (CyberArk PAM, LDAP, RBAC). Estudiante del Máster Universitario en Sistemas Inteligentes en la Universitat Jaume I.
+> Portfolio profesional de Víctor Blasco, Software Engineer especializado en Java/Spring Boot, Python/Django, React/TypeScript, PostgreSQL, Docker y seguridad (CyberArk PAM, LDAP, RBAC). Estudiante del Máster Universitario en Sistemas Inteligentes en la Universitat Jaume I.
 
 ## Información Principal
 - [Sobre mí](/#about): Perfil profesional, stack técnico categorizado (Backend, Datos con SQL/PostgreSQL/MongoDB/Redis, Infraestructura/DevOps, Seguridad con CyberArk PAM/LDAP/RBAC, Testing, Frontend con React/TypeScript) e idiomas.

@@ -17,9 +17,9 @@ const resources = {
       },
       header: {
         greeting: "Disponible para nuevas oportunidades",
-        role: "Backend Software Engineer",
+        role: "Software Engineer",
         subheadline:
-          "Java/Spring Boot · Python/Django · PostgreSQL — con foco en seguridad (CyberArk PAM)",
+          "Java/Spring Boot · Python/Django · React/TypeScript · PostgreSQL — con foco en seguridad (CyberArk PAM)",
         location:
           "Castellón, España · Remoto / Híbrido / Abierto a reubicación",
         download_cv: "Descargar CV",
@@ -28,7 +28,7 @@ const resources = {
       },
       about: {
         title: "Sobre mí",
-        text: "Ingeniero Informático por la Universitat Jaume I y estudiante del Máster Universitario en Sistemas Inteligentes, orientado a backend. Desarrollo con Java/Spring Boot y Python/Django sobre PostgreSQL, construyo pipelines ETL con procesamiento asíncrono (Celery/Redis) y despliego con Docker y Nginx. En mis prácticas en Pamesa diseñé y desplegué end-to-end (junto al equipo de IT) una plataforma de KPIs de ciberseguridad que integra Cortex XDR, Proofpoint y Endpoint Central, y he completado el bootcamp de CyberArk PAM de NTT DATA. Busco un rol de backend donde la seguridad forme parte del diseño, no sea un añadido.",
+        text: "Ingeniero Informático por la Universitat Jaume I y estudiante del Máster Universitario en Sistemas Inteligentes. Desarrollo con Java/Spring Boot, Python/Django y React/TypeScript sobre PostgreSQL, construyo pipelines ETL con procesamiento asíncrono (Celery/Redis) y despliego con Docker y Nginx. En mis prácticas en Pamesa diseñé y desplegué end-to-end (junto al equipo de IT) una plataforma de KPIs de ciberseguridad que integra Cortex XDR, Proofpoint y Endpoint Central, y he completado el bootcamp de CyberArk PAM de NTT DATA. Busco un puesto de software engineer donde la seguridad forme parte del diseño, no sea un añadido.",
         languages_title: "Idiomas",
         lang_spanish: "Castellano",
         lang_valencian: "Valenciano",
@@ -506,7 +506,7 @@ const resources = {
         copyright:
           "© {{year}} Víctor Blasco García. Todos los derechos reservados.",
         design_by: "Diseñado & Desarrollado por Víctor Blasco",
-        role: "Ingeniería Informática | Backend & Seguridad",
+        role: "Ingeniería Informática | Software & Seguridad",
         home: "Inicio",
         back_to_top: "Volver arriba",
       },
@@ -526,9 +526,9 @@ const resources = {
       },
       header: {
         greeting: "Open to new opportunities",
-        role: "Backend Software Engineer",
+        role: "Software Engineer",
         subheadline:
-          "Java/Spring Boot · Python/Django · PostgreSQL — security-focused (CyberArk PAM)",
+          "Java/Spring Boot · Python/Django · React/TypeScript · PostgreSQL — security-focused (CyberArk PAM)",
         location:
           "Castellón, Spain · Remote / Hybrid / Open to relocation",
         download_cv: "Download CV",
@@ -537,7 +537,7 @@ const resources = {
       },
       about: {
         title: "About me",
-        text: "Computer Engineering graduate (Universitat Jaume I) currently pursuing an MSc in Intelligent Systems, focused on backend. I build with Java/Spring Boot and Python/Django on PostgreSQL, design ETL pipelines with asynchronous processing (Celery/Redis), and deploy with Docker and Nginx. During my internship at Pamesa I designed and deployed end-to-end (in coordination with the IT team) a cybersecurity KPI platform integrating Cortex XDR, Proofpoint, and Endpoint Central, and I've completed NTT DATA's CyberArk PAM bootcamp. I'm looking for a backend role where security is part of the design, not an afterthought.",
+        text: "Computer Engineering graduate (Universitat Jaume I) currently pursuing an MSc in Intelligent Systems. I build with Java/Spring Boot, Python/Django, and React/TypeScript on PostgreSQL, design ETL pipelines with asynchronous processing (Celery/Redis), and deploy with Docker and Nginx. During my internship at Pamesa I designed and deployed end-to-end (in coordination with the IT team) a cybersecurity KPI platform integrating Cortex XDR, Proofpoint, and Endpoint Central, and I've completed NTT DATA's CyberArk PAM bootcamp. I'm looking for a software engineering role where security is part of the design, not an afterthought.",
         languages_title: "Languages",
         lang_spanish: "Spanish",
         lang_valencian: "Valencian",
@@ -1014,7 +1014,7 @@ const resources = {
       footer: {
         copyright: "© {{year}} Víctor Blasco García. All rights reserved.",
         design_by: "Designed & Developed by Víctor Blasco",
-        role: "Computer Engineering | Backend & Security",
+        role: "Computer Engineering | Software & Security",
         home: "Home",
         back_to_top: "Back to top",
       },
