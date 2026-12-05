@@ -62,7 +62,7 @@ function Navbar({ darkMode, onToggleTheme }) {
 
   // ScrollSpy: Detectar qué sección está activa según la posición del scroll
   useEffect(() => {
-    const sections = ["about", "projects", "experience", "contact"];
+    const sections = ["about", "projects", "experience"];
 
     const handleScroll = () => {
       const scrollPosition = window.scrollY + 180; // Offset para la barra fija
@@ -123,14 +123,6 @@ function Navbar({ darkMode, onToggleTheme }) {
           onClick={() => setIsMenuOpen(false)}
         >
           {t("navbar.experience")}
-        </a>
-        <a
-          href="#contact"
-          className={activeSection === "contact" ? "active" : ""}
-          aria-current={activeSection === "contact" ? "location" : undefined}
-          onClick={() => setIsMenuOpen(false)}
-        >
-          {t("navbar.contact")}
         </a>
       </div>
 

@@ -10,7 +10,6 @@
   - **MoRMaS:** Sistema de gestión de carreras de montaña en Java/Spring Boot, JdbcTemplate y Thymeleaf sobre un esquema PostgreSQL de 14 tablas con borrado lógico (soft delete) y puntuación de usabilidad SUS de 87,5/100.
   - **Market Pulse:** Paquete Python de análisis financiero con Pandas/NumPy, tests en pytest y visualización en Streamlit.
 - [Trayectoria](/#experience): Experiencia profesional y formación (Máster Universitario en Sistemas Inteligentes en Universitat Jaume I, Bootcamp CyberArk PAM en NTT DATA, Prácticas en Pamesa Grupo Empresarial, Erasmus+ en Università degli Studi di Milano, Grado en Ingeniería Informática en Universitat Jaume I y empleos de verano en Pamesa (Eco Porcelánico) · WANDEGAR S.L.U.).
-- [Contacto](/#contact): Formulario y vías de contacto directo.
 
 ## Enlaces Externos
 - [GitHub](https://github.com/Victor-Blasco): Repositorios de proyectos y código abierto.

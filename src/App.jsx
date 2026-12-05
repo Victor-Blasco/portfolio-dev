@@ -9,7 +9,6 @@ import "./App.css";
 
 const Projects = lazy(() => import("./components/Projects"));
 const Experience = lazy(() => import("./components/Experience"));
-const Contact = lazy(() => import("./components/Contact"));
 const Footer = lazy(() => import("./components/Footer"));
 
 // Función para obtener el modo inicial
@@ -62,7 +61,6 @@ function App() {
         <Suspense fallback={<div className="section-skeleton" aria-hidden="true" />}>
           <Projects />
           <Experience />
-          <Contact />
         </Suspense>
       </main>
       <Suspense fallback={null}>
