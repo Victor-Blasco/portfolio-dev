@@ -93,10 +93,6 @@ function Navbar({ darkMode, onToggleTheme }) {
 
   return (
     <nav ref={navRef} className="glass-panel">
-      <div className="nav-logo">
-        <a href="#root" onClick={() => setIsMenuOpen(false)}>VB</a>
-      </div>
-
       <div id="primary-navigation" className={`nav-links ${isMenuOpen ? "active" : ""}`}>
         <a
           href="#about"
