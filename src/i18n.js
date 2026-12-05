@@ -141,13 +141,6 @@ const resources = {
                 title: "Code-Splitting, 123 Tests (Vitest) y CI con Biome",
                 desc: "Carga diferida de vistas pesadas y librerías de gráficas con preact/compat, respaldada por 9 suites (123 tests de dominio, sincronización, seguridad y accesibilidad) y validación continua con tsc, Vitest y Biome."
               }
-            ],
-            contributions_title: "Alcance Técnico Clave",
-            contributions: [
-              "Registro en vivo pensado para móvil: precarga de última sesión, temporizador de descanso persistente en navegación y soporte de carga con peso corporal (+BW).",
-              "Analítica de fuerza y composición corporal: cálculo de e1RM, tendencia de peso con media móvil de 7 días, matriz semanal de volumen muscular y calendario de adherencia.",
-              "Coach IA contextualizado: informes técnicos o sencillos adaptados a la fase nutricional y de entrenamiento activa (definición, volumen, mantenimiento).",
-              "Calidad y portabilidad: 123 tests automatizados en Vitest (incluyendo security.test.ts y ui-a11y.test.ts), exportación/restauración completa y despliegue continuo en Firebase Hosting."
             ]
           },
           tfg: {
@@ -213,13 +206,6 @@ const resources = {
                 title: "Despliegue con Docker Compose y CI en GitHub Actions",
                 desc: "Orquestación aislada con Docker Compose (Nginx, Gunicorn, PostgreSQL, Redis y worker Celery) gobernada por healthchecks, respaldada por integración continua en GitHub Actions que ejecuta pytest y la suite de Django en cada entrega."
               }
-            ],
-            contributions_title: "Alcance Técnico e Impacto (End-to-End)",
-            contributions: [
-              "Correlación Multi-Fuente (Shadow IT): Identificación de alertas generadas por equipos fuera del inventario corporativo y análisis de amenazas de correo en Proofpoint con enriquecimiento geográfico por IP.",
-              "Ingesta Asíncrona y Optimización (~1 min a ~25 s, ~58%): Paralelización de ingestas independientes en segundo plano con Celery y Redis sin bloquear el servidor web, reduciendo el tiempo de ejecución de ~1 min a ~25 s (~58%) con auditoría completa de cada ciclo.",
-              "Calidad de Software y ADRs: Batería de tests unitarios y de integración (pytest + Django tests) para el pipeline ETL y el control de acceso (RBAC), manteniendo registro documental en ADRs.",
-              "Puesta en Producción y Seguridad: Configuración de cabeceras de seguridad en Nginx, aislamiento de secretos por entorno y automatización de copias de seguridad."
             ]
           },
           gustome: {
@@ -614,13 +600,6 @@ const resources = {
                 title: "Code-Splitting, 123 Tests (Vitest) & Biome CI",
                 desc: "Lazy-loaded heavy views and charting modules via preact/compat, backed by 9 test suites (123 tests covering domain logic, sync, security, and accessibility) plus tsc, Vitest, and Biome in CI."
               }
-            ],
-            contributions_title: "Key Technical Scope",
-            contributions: [
-              "Mobile-first live workout logging: preloads previous sets, persistent rest timer across tabs, and bodyweight (+BW) load support.",
-              "Strength & body composition analytics: e1RM progression tracking, 7-day moving average weight trend, weekly muscle volume matrix, and adherence calendar.",
-              "Phase-aware AI Coach: technical or plain-language reports tailored to the active training/nutrition phase (cutting, bulking, maintenance).",
-              "Quality & portability: 123 automated Vitest tests (including security.test.ts and ui-a11y.test.ts), full backup/restore, and continuous deployment on Firebase Hosting."
             ]
           },
           tfg: {
@@ -686,13 +665,6 @@ const resources = {
                 title: "Docker Compose Deployment & GitHub Actions CI",
                 desc: "Isolated orchestration with Docker Compose (Nginx, Gunicorn, PostgreSQL, Redis, and Celery worker) governed by healthchecks, backed by a GitHub Actions CI pipeline running pytest and Django test suites on every push."
               }
-            ],
-            contributions_title: "Technical Scope & Impact (End-to-End)",
-            contributions: [
-              "Multi-Source Correlation (Shadow IT): Automated identification of critical alerts triggered by uninventoried assets and Proofpoint email threat intelligence with IP geolocation enrichment.",
-              "Asynchronous Ingestion & Optimization (~1 min to ~25 s, ~58%): Parallelized independent data ingestions in the background via Celery and Redis without blocking web threads, cutting execution time from ~1 min to ~25 s (~58%) with full audit logging.",
-              "Software Quality & ADRs: Unit and integration test coverage (pytest + Django tests) across the ETL pipeline and role-based access control (RBAC), documented through formal ADRs.",
-              "Production Hardening: Security HTTP headers in Nginx, environment-isolated secrets management, and automated database backup scripts."
             ]
           },
           gustome: {

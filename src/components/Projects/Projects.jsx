@@ -419,7 +419,6 @@ function Projects() {
       {/* Modal de Arquitectura / Caso de Estudio */}
       <ArchitectureModal
         isOpen={archModalState.isOpen}
-        isLightboxOpen={lightbox.isOpen}
         projectKey={archModalState.key}
         fallbackTitle={archModalState.title}
         previewImages={activeModalPreviews}
