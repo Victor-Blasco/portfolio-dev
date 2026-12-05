@@ -157,6 +157,27 @@ function Projects() {
 
   const projectsData = [
     {
+      key: "tfg",
+      tag: t("projects.tags.tfg"),
+      title: t("projects.titles.tfg"),
+      subtitle: t("projects.periods.tfg"),
+      role: t("projects.roles.tfg"),
+      description: t("projects.descriptions.tfg"),
+      tech: ["Python (Django)", "PostgreSQL", "Celery/Redis", "Docker", "Nginx", "GitHub Actions"],
+      images: getProjectImages(tfgGlob, "tfg", t),
+      references: [
+        {
+          label: "Architecture",
+          hasArchitectureModal: true,
+          archKey: "tfg",
+        },
+        {
+          label: "Private",
+          isPrivate: true,
+        },
+      ],
+    },
+    {
       key: "rackmark",
       tag: t("projects.tags.rackmark"),
       title: t("projects.titles.rackmark"),
@@ -179,27 +200,6 @@ function Projects() {
         {
           label: "GitHub",
           url: "https://github.com/Victor-Blasco/RackMark",
-        },
-      ],
-    },
-    {
-      key: "tfg",
-      tag: t("projects.tags.tfg"),
-      title: t("projects.titles.tfg"),
-      subtitle: t("projects.periods.tfg"),
-      role: t("projects.roles.tfg"),
-      description: t("projects.descriptions.tfg"),
-      tech: ["Python (Django)", "PostgreSQL", "Celery/Redis", "Docker", "Nginx", "GitHub Actions"],
-      images: getProjectImages(tfgGlob, "tfg", t),
-      references: [
-        {
-          label: "Architecture",
-          hasArchitectureModal: true,
-          archKey: "tfg",
-        },
-        {
-          label: "Private",
-          isPrivate: true,
         },
       ],
     },

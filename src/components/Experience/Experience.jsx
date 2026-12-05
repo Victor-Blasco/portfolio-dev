@@ -63,7 +63,7 @@ const GraduationCapIcon = () => (
 function Experience() {
   const sectionRef = useIntersectionObserver();
   const { t } = useTranslation();
-  const [filter, setFilter] = useState("all");
+  const [filter, setFilter] = useState("work");
 
   const handleFilterChange = (selectedFilter) => {
     setFilter(selectedFilter);
@@ -169,7 +169,11 @@ function Experience() {
 
         {timelineData.map((item, index) => {
           const isFilteredOut = filter !== "all" && filter !== item.type;
-          const isLeft = index % 2 === 0;
+          const visibleIndex =
+            filter === "all"
+              ? index
+              : timelineData.slice(0, index).filter((entry) => entry.type === filter).length;
+          const isLeft = visibleIndex % 2 === 0;
 
           return (
             <div
