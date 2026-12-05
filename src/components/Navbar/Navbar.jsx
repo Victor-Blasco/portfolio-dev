@@ -79,10 +79,8 @@ function Navbar({ darkMode, onToggleTheme }) {
         }
       }
 
-      // Si está en el tope de la página
-      if (window.scrollY < 250) {
-        setActiveSection("");
-      }
+      // Si el scroll está por encima de la primera sección, limpiar indicador activo
+      setActiveSection("");
     };
 
     window.addEventListener("scroll", handleScroll, { passive: true });

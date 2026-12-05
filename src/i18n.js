@@ -56,9 +56,9 @@ const resources = {
         title: "Proyectos",
         private_repo: "Código privado (NDA)",
         view_on_github: "Ver en GitHub",
-        view_demo: "Probar Demo",
-        view_architecture: "Ver Arquitectura",
-        previews_title: "Vista Previa de la Interfaz",
+        view_demo: "Probar demo",
+        view_architecture: "Ver arquitectura",
+        previews_title: "Vista previa de la interfaz",
         zoom_preview: "Ampliar captura",
         prev_image: "Imagen anterior",
         next_image: "Siguiente imagen",
@@ -427,7 +427,7 @@ const resources = {
         title: "Trayectoria",
         subtitle:
           "Una mirada cronológica a mi formación académica y mi trayectoria profesional.",
-        filter_all: "Ver Todo",
+        filter_all: "Ver todo",
         filter_work: "Experiencia",
         filter_education: "Educación",
         titles: {

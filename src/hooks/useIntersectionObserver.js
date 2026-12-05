@@ -15,6 +15,13 @@ export function useIntersectionObserver(options = {}) {
 
   useEffect(() => {
     const node = elementRef.current;
+    if (!node) return;
+
+    // Solo ocultar para animación de entrada si la sección nace por debajo del viewport
+    if (node.getBoundingClientRect().top > window.innerHeight) {
+      node.classList.add('reveal-ready');
+    }
+
     const observer = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting) {
         entry.target.classList.add('visible');
@@ -26,14 +33,10 @@ export function useIntersectionObserver(options = {}) {
       rootMargin
     });
 
-    if (node) {
-      observer.observe(node);
-    }
+    observer.observe(node);
 
     return () => {
-      if (node) {
-        observer.unobserve(node);
-      }
+      observer.unobserve(node);
     };
   }, [threshold, root, rootMargin]);
 

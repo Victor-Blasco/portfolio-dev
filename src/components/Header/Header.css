@@ -80,8 +80,9 @@
 /* Modern pill greeting badge */
 .avatar-bubble {
   position: absolute;
-  top: -6px;
-  right: -155px;
+  top: -10px;
+  left: calc(100% + 0.75rem);
+  right: auto;
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -174,10 +175,8 @@
 }
 
 .hero-location {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.45rem;
+  display: block;
+  text-align: center;
   max-width: 640px;
   margin: 0 auto;
   font-size: 0.96rem;
@@ -186,8 +185,10 @@
 }
 
 .hero-location svg {
+  display: inline-block;
+  vertical-align: -0.15em;
+  margin-right: 0.4rem;
   color: var(--accent);
-  flex-shrink: 0;
 }
 
 .header-links {
@@ -242,6 +243,7 @@
   .avatar-bubble {
     position: relative;
     top: auto;
+    left: auto;
     right: auto;
     transform: none;
     animation: float 5s ease-in-out infinite;
